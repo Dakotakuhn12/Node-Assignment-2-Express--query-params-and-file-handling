@@ -1,0 +1,39 @@
+### 
+GET http://localhost:3000/messages
+
+###
+
+### 
+GET http://localhost:3000/messages?title=welcome
+
+###
+
+### 
+GET http://localhost:3000/messages?title=welcome&shift=3
+
+###
+
+### 
+GET http://localhost:3000/messages?title=doesnotexist
+
+###
+
+### 
+POST http://localhost:3000/messages
+Content-Type: application/json
+
+{
+  "title": "note",S
+  "message": "this is a secret note",
+  "shift": 3
+}
+
+###
+
+### 
+POST http://localhost:3000/messages
+Content-Type: application/json
+
+{
+  "title": "bad"
+}
